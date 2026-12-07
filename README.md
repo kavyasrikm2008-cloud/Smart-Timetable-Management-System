@@ -5,7 +5,7 @@ Smart Timetable Management System
 
 About
 
-A Java-based college timetable management application developed to manage academic schedules efficiently.
+A Java-based smart timetable management application developed to manage academic schedules efficiently.
 
 Features
 
